@@ -1,31 +1,8 @@
-# ---- Python ----
 __pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-
-# ---- Virtual Environments ----
-venv/
-.env/
-.env.*
-
-# ---- Jupyter ----
-.ipynb_checkpoints/
-
-# ---- OS Files ----
-.DS_Store
-Thumbs.db
-
-# ---- Data Files ----
+*.pyc
 *.csv
 *.xlsx
-*.parquet
-
-# ---- Logs & Outputs ----
-*.log
-results/
-plots/
-
-# ---- IDEs ----
+.DS_Store
+.venv/
+venv/
 .vscode/
-.idea/
